@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Em busca da cidade perdida</title>
+</head>
+<body>
+   <main>
+    <div class="passo" id="passo-0">
+        <p>Um dia desses dentro de um livro da escola, vi um convite super secreto onde estava dizendo que chegaria em uma escola de magia, esse convite deixava as pistas do lugar, então decidi segui-lás.</p>
+        <button class="btn-próximo" data-proximo="1">Floresta da Mágia</button> 
+        <button class="btn-próximo" data-proximo="2">Seguir para o centro da cidade</button>
+    </div>
+   </main> 
+
+
+
+</body>
+</html>
